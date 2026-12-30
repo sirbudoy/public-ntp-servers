@@ -575,6 +575,14 @@ servers:
   notes: ''
   vm: false
 
+- hostname: '[kh.ntp.sheepnet.org](https://sheepnet.org)'
+  AS: AS154177
+  stratum: 2
+  location: Cambodia
+  owner: SheepNet
+  notes: Phnom Penh, IPv4
+  vm: true
+
 - hostname: ntp.yul.canix.ca
   AS: AS14086
   stratum: 1
@@ -1079,11 +1087,11 @@ servers:
   notes: ''
   vm: false
 
-- hostname: '[ntp-hk.bitecart.net](https://sheeplab-hk.bitecart.net)'
+- hostname: '[hk.ntp.sheepnet.org](https://sheepnet.org)'
   AS: AS207847
-  stratum: 3
+  stratum: 2
   location: Hong Kong
-  owner: SheepLab
+  owner: SheepNet
   notes: IPv4 & IPv6
   vm: true
 
@@ -1255,6 +1263,14 @@ servers:
   notes: ''
   vm: false
 
+- hostname: '[mm.ntp.sheepnet.org](https://sheepnet.org)'
+  AS: AS154177
+  stratum: 2
+  location: Myanmar
+  owner: SheepNet
+  notes: Yangon, IPv4
+  vm: true
+
 - hostname: ntppool1.time.nl
   AS: AS1140
   stratum: 1
@@ -1318,6 +1334,14 @@ servers:
   owner: VSL
   notes: ''
   vm: false
+
+- hostname: '[pe.ntp.sheepnet.org](https://sheepnet.org)'
+  AS: AS154177
+  stratum: 2
+  location: Peru
+  owner: SheepNet
+  notes: Lima, IPv4
+  vm: true
 
 - hostname: tempus1.gum.gov.pl
   AS: AS43900
@@ -1557,6 +1581,14 @@ servers:
   location: Singapore
   owner: aki
   notes: IPv4 & IPv6
+  vm: true
+
+- hostname: '[za.ntp.sheepnet.org](https://sheepnet.org)'
+  AS: AS154177
+  stratum: 2
+  location: South Africa
+  owner: SheepNet
+  notes: Johannesburg, IPv4
   vm: true
 
 - hostname: hora.roa.es
@@ -2087,11 +2119,11 @@ servers:
   notes: ''
   vm: false
 
-- hostname: '[ntp-us.bitecart.net](https://sheeplab.bitecart.net)'
+- hostname: '[us.ntp.sheepnet.org](https://sheepnet.org)'
   AS: AS394727
   stratum: 2
   location: US
-  owner: SheepLab
+  owner: SheepNet
   notes: Dallas, IPv4 & IPv6
   vm: true
 
